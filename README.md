@@ -207,7 +207,3 @@ Credit-Card-Analytics-Dashboard/
 📍 Mumbai, India
 
 GitHub: https://github.com/bunty200
-
-
-
-# ⭐ If you found this project useful, consider giving it a Star!
